@@ -26,8 +26,17 @@ const at = (ym) => { const [y, m] = ym.split("-").map(Number); return ((y + (m -
 const bar = (label, start, end, cls = "", extra = "") =>
   `<li><span class="bar-label">${t(label)}</span><span class="track"><span class="bar ${cls}" style="left:${at(start).toFixed(2)}%;width:${(at(end) - at(start)).toFixed(2)}%"></span>${extra}</span></li>`;
 
+// 이름 옆 선 위에 앉은 구름 (클라우드 이행). 선의 높이는 y=104
+const cloud = `<svg class="cloud" viewBox="0 0 164 128" aria-hidden="true">
+<g class="legs"><path d="M66 100v17M98 100v17"/><path class="shoes" d="M61 119h6M97 119h6"/></g>
+<g class="puff"><circle cx="44" cy="74" r="29"/><circle cx="80" cy="50" r="40"/><circle cx="120" cy="71" r="32"/><rect x="15" y="66" width="137" height="38" rx="19"/></g>
+<g class="cheeks"><ellipse cx="57" cy="75" rx="7.5" ry="4.8"/><ellipse cx="107" cy="75" rx="7.5" ry="4.8"/></g>
+<g class="eyes"><ellipse cx="68" cy="63" rx="3.8" ry="5"/><ellipse cx="96" cy="63" rx="3.8" ry="5"/></g>
+<path class="smile" d="M75 72q7 7.5 14 0"/>
+</svg>`;
+
 // 이행 완료 시점에서 퍼져 나가는 선
-const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true"><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0"><stop offset=".3" stop-color="#b55e22"/><stop offset=".62" stop-color="#ffe6d2"/></linearGradient><g stroke="url(#ray)">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${170 + i * 45}" y2="0"/>`).join("")}</g></svg>`;
+const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true"><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0"><stop offset=".3" stop-color="#b55e22"/><stop offset=".6" stop-color="#ffe6d2"/><stop offset=".8" stop-color="#ffe6d2" stop-opacity="0"/></linearGradient><g stroke="url(#ray)">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${170 + i * 45}" y2="0"/>`).join("")}</g></svg>`;
 
 function chart(c) {
   const years = Array.from({ length: TO - FROM }, (_, i) => FROM + i);
@@ -82,7 +91,7 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="../${l}/">`).joi
 <div class="langs">${langs.map((l) => `<a href="../${l}/" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="page"' : ""}>${pages[l].label}</a>`).join("")}</div>
 </header>
 <main id="main">
-<div class="hero"><h1>${t(p.name)}</h1><p class="lead">${t(p.lead)}</p>
+<div class="hero"><div class="name"><h1>${t(p.name)}</h1>${cloud}</div><p class="lead">${t(p.lead)}</p>
 ${chart(p.chart)}</div>
 ${shown.map((s) => row(s, p, body[s]())).join("\n")}
 </main>

@@ -58,6 +58,16 @@ mark { background: #ffe39b; color: var(--ink); padding: 0 .3em; border-radius: 3
 .hero { position: relative; margin-top: -1px; overflow: hidden; background: var(--orange); color: var(--paper); padding: clamp(2.5rem, 7vh, 5rem) var(--gutter) 0; }
 h1 { display: flex; align-items: center; gap: 2.5rem; white-space: nowrap; font-size: clamp(3rem, 8.5vw, 6.75rem); line-height: 1.15; font-weight: 700; letter-spacing: -.02em; color: var(--peach); }
 h1::after { content: ""; flex: 1; height: 1.5px; background: var(--peach); margin-right: calc(var(--gutter) * -1); }
+/* the cloud sits on the rule: its seat is 24/128 of its height above its bottom edge */
+.name { position: relative; z-index: 1; }
+.cloud { --w: clamp(9rem, 13vw, 11.5rem); position: absolute; right: 7%; bottom: 50%; width: var(--w); margin-bottom: calc(var(--w) * -24 / 164); overflow: visible; }
+.puff { fill: #fff8f0; }
+.cheeks { fill: #f3bb93; }
+.eyes { fill: var(--ink); transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+.smile { fill: none; stroke: var(--ink); stroke-width: 2.6; stroke-linecap: round; }
+.legs path { fill: none; stroke: #fff8f0; stroke-width: 7; stroke-linecap: round; }
+.legs .shoes { stroke: var(--ink); }
+@keyframes blink { 0%, 94%, 100% { transform: none; } 97% { transform: scaleY(.1); } }
 .lead { position: relative; z-index: 1; margin-top: 1rem; max-width: 36em; text-wrap: pretty; font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.65; }
 
 /* orange belongs to the name; it fades to beige before the chart text begins */
@@ -129,6 +139,7 @@ tbody td:nth-child(2) { white-space: nowrap; }
   .js .top nav a { padding: .55rem 0; }
   .langs a { padding: .25rem .6rem; }
   h1 { gap: 1.25rem; }
+  .cloud { --w: clamp(4.4rem, 20vw, 8rem); right: 0; }
   .chart li { grid-template-columns: 1fr; margin-top: .8rem; }
   .track { height: 2.1rem; }
   .bar { top: .3rem; bottom: .4rem; }
@@ -145,15 +156,17 @@ tbody td:nth-child(2) { white-space: nowrap; }
   .main { padding: 1.6rem var(--gutter) 2.5rem; }
 }
 
+@media (max-width: 359px) { .cloud { display: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .bar { animation: none; }
+  .bar, .eyes { animation: none; }
 }
 
 @media print {
   @page { size: A4; margin: 14mm 16mm; }
   body { font-size: 9.5pt; line-height: 1.55; }
-  .top, .skip, .chart, h1::after { display: none; }
+  .top, .skip, .chart, .cloud, h1::after { display: none; }
   .hero { background: none; color: inherit; padding: 0; }
   h1 { font-size: 24pt; color: var(--ember); }
   .lead { font-size: 11pt; margin-top: 2mm; }
