@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync, copyFileSync } from "node:fs";
 import { facts, pages } from "./content.mjs";
 
 const release = process.argv.includes("--release");
-const langs = Object.keys(pages);
+const langs = ["en", "ko", "ja"]; // 언어 메뉴 순서
 const sections = ["about", "work", "results", "skills", "education", "notes", "contact"];
 const strings = (v) => (typeof v === "string" ? [v] : Object.values(v).flatMap(strings));
 
