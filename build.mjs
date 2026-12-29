@@ -26,6 +26,9 @@ const at = (ym) => { const [y, m] = ym.split("-").map(Number); return ((y + (m -
 const bar = (label, start, end, cls = "", extra = "") =>
   `<li><span class="bar-label">${t(label)}</span><span class="track"><span class="bar ${cls}" style="left:${at(start).toFixed(2)}%;width:${(at(end) - at(start)).toFixed(2)}%"></span>${extra}</span></li>`;
 
+// 이행 완료 시점에서 퍼져 나가는 선
+const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${i * 57}" y2="0"/>`).join("")}</svg>`;
+
 function chart(c) {
   const years = Array.from({ length: TO - FROM }, (_, i) => FROM + i);
   return `<figure class="chart">
@@ -34,7 +37,7 @@ function chart(c) {
 ${bar(c.grad, "2014-04", "2017-04", "study")}
 ${bar(c.pay, "2017-07", "2023-01")}
 ${bar(c.auth, "2021-01", "2025-01")}
-${bar(c.card, facts.fujitsuStart ?? "2025-01", "2027-01", facts.fujitsuStart ? "now" : "now unsure", `<span class="cutover" style="left:${at("2026-06").toFixed(2)}%"></span>`)}
+${bar(c.card, facts.fujitsuStart ?? "2025-01", "2027-01", facts.fujitsuStart ? "now" : "now unsure", `<span class="cutover" style="left:${at("2026-06").toFixed(2)}%">${rays}</span>`)}
 </ul>
 <div class="axis" aria-hidden="true">${years.map((y) => `<span>${y}</span>`).join("")}</div>
 <p class="cutover-note">${t(c.cutover)}</p>
@@ -49,9 +52,9 @@ function page(lang) {
   const shown = sections.filter((s) => s !== "contact" || facts.email !== "");
   const body = {
     about: () => p.about.map((x) => `<p>${t(x)}</p>`).join(""),
-    work: () => p.jobs.map((j) => `<article><p class="period">${t(j.period)}</p><h3>${t(j.company)}</h3><p class="project">${t(j.project)}</p>
-<ul>${j.items.map((i) => `<li>${t(i)}</li>`).join("")}</ul>
-<dl>${j.meta.map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${t(v)}</dd></div>`).join("")}</dl></article>`).join(""),
+    work: () => p.jobs.map((j) => `<article><div class="side"><p class="period">${t(j.period)}</p><h3>${t(j.company)}</h3>
+<dl>${j.meta.map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${t(v)}</dd></div>`).join("")}</dl></div>
+<div class="main"><p class="project">${t(j.project)}</p><ul>${j.items.map((i) => `<li>${t(i)}</li>`).join("")}</ul></div></article>`).join(""),
     results: () => p.results.map(([h, x]) => `<article><h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
     skills: () => `<table><thead><tr>${p.skillHead.map((h) => `<th scope="col">${t(h)}</th>`).join("")}</tr></thead><tbody>${p.skills.map(([a, b, c]) => `<tr><th scope="row">${t(a)}</th><td>${t(b)}</td><td>${t(c)}</td></tr>`).join("")}</tbody></table><p class="note">${t(p.skillNote)}</p>`,
     education: () => p.education.map(([d, h, x]) => `<article>${d ? `<p class="period">${t(d)}</p>` : ""}<h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
@@ -79,8 +82,8 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="../${l}/">`).joi
 <div class="langs">${langs.map((l) => `<a href="../${l}/" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="page"' : ""}>${pages[l].label}</a>`).join("")}</div>
 </header>
 <main id="main">
-<div class="hero"><h1>${t(p.name)}</h1><p>${t(p.lead)}</p></div>
-${chart(p.chart)}
+<div class="hero"><h1>${t(p.name)}</h1><p class="lead">${t(p.lead)}</p>
+${chart(p.chart)}</div>
 ${shown.map((s) => row(s, p, body[s]())).join("\n")}
 </main>
 <script src="../site.js"></script>
