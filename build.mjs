@@ -27,7 +27,7 @@ const bar = (label, start, end, cls = "", extra = "") =>
   `<li><span class="bar-label">${t(label)}</span><span class="track"><span class="bar ${cls}" style="left:${at(start).toFixed(2)}%;width:${(at(end) - at(start)).toFixed(2)}%"></span>${extra}</span></li>`;
 
 // 이행 완료 시점에서 퍼져 나가는 선
-const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${i * 57}" y2="0"/>`).join("")}</svg>`;
+const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true"><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0"><stop offset=".3" stop-color="#b55e22"/><stop offset=".62" stop-color="#ffe6d2"/></linearGradient><g stroke="url(#ray)">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${170 + i * 45}" y2="0"/>`).join("")}</g></svg>`;
 
 function chart(c) {
   const years = Array.from({ length: TO - FROM }, (_, i) => FROM + i);
