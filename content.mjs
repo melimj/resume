@@ -36,10 +36,10 @@ export const pages = {
         project: "クレジットカードシステムのクラウド移行・保守・開発",
         items: [
           "2026年12月 –　開発チームに参画",
-          "2026年6月の移行後 – 11月　保守チーム（10名）のリーダー",
+          "2026年6月の移行後 – 11月　保守チーム（5名）のリーダー",
           "2025年1月 – 2026年6月　クラウド基盤（AWS）への移行プロジェクトで移行設計とテストを担当し、移行を完了",
         ],
-        meta: [["規模", "顧客数1,600万人、保守チーム10名"], ["環境", "AWS、Java、Oracle、Hinemos（移行後のジョブ管理）"]],
+        meta: [["規模", "顧客数1,600万人、保守チーム5名"], ["環境", "AWS、Java、Oracle、Hinemos（移行後のジョブ管理）"]],
       },
       {
         period: "2017年4月 – 2024年12月",
@@ -113,10 +113,10 @@ export const pages = {
         project: "Credit card system: cloud migration, maintenance and development",
         items: [
           "From December 2026: development team",
-          "After the June 2026 migration, to November: led the maintenance team of 10",
+          "After the June 2026 migration, to November: led the maintenance team of 5",
           "January 2025 to June 2026: handled migration design and testing for the move to AWS, through to completion",
         ],
-        meta: [["Scale", "16 million customers, maintenance team of 10"], ["Environment", "AWS, Java, Oracle, Hinemos (job management after the migration)"]],
+        meta: [["Scale", "16 million customers, maintenance team of 5"], ["Environment", "AWS, Java, Oracle, Hinemos (job management after the migration)"]],
       },
       {
         period: "April 2017 – December 2024",
@@ -190,10 +190,10 @@ export const pages = {
         project: "신용카드 시스템 클라우드 이행·유지보수·개발",
         items: [
           "2026년 12월부터: 개발팀 합류",
-          "2026년 6월 이행 후 11월까지: 유지보수팀(10명) 리더",
+          "2026년 6월 이행 후 11월까지: 유지보수팀(5명) 리더",
           "2025년 1월부터 2026년 6월까지: 클라우드(AWS) 이행 프로젝트에서 이행 설계와 테스트를 담당해 이행 완료",
         ],
-        meta: [["규모", "고객 1,600만 명, 유지보수팀 10명"], ["환경", "AWS, Java, Oracle, Hinemos(이행 후 잡 관리)"]],
+        meta: [["규모", "고객 1,600만 명, 유지보수팀 5명"], ["환경", "AWS, Java, Oracle, Hinemos(이행 후 잡 관리)"]],
       },
       {
         period: "2017년 4월 – 2024년 12월",
