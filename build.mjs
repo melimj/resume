@@ -19,7 +19,7 @@ if (release) {
 }
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const t = (s) => esc(s).replace(/\[\[(.*?)\]\]/g, "<mark>$1</mark>");
+const t = (s) => esc(s).replace(/\[\[(.*?)\]\]/g, "<mark>$1</mark>").replace(/\n/g, "<br>"); // 문구의 \n은 줄바꿈
 
 const FROM = 2014, TO = 2027;
 const at = (ym) => { const [y, m] = ym.split("-").map(Number); return ((y + (m - 1) / 12 - FROM) / (TO - FROM)) * 100; };

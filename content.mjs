@@ -2,7 +2,7 @@
 // [[...]] 는 아직 확인이 필요한 내용입니다. 하나라도 남아 있으면 공개용 빌드가 멈춥니다.
 
 export const facts = {
-  fujitsuStart: "2025-01", // 입사 연월. 예: "2025-01"
+  fujitsuStart: "2025-03", // 입사 연월. 예: "2025-01"
   email: "", // 공개할 이메일. 공개하지 않으려면 "" (빈 문자열)
   notion: "https://incongruous-cook-954.notion.site/Portfolio-445c7d6c273a8149a862d71e0955b6e6", // 노션 게시 주소. 예: "https://....notion.site/...". null이면 시안에만 자리가 보이고 공개용에서는 숨깁니다. ""이면 항상 숨깁니다.
 };
@@ -26,18 +26,19 @@ export const pages = {
       cutover: "2026年6月 クラウド移行完了",
     },
     about: [
-      "通信会社で、利用者が5,000万人を超える決済システムの開発と保守を担当しました。開発だけでなく、お客様との調整や工数を減らす提案もしてきました。新人に技術を教え、サブリーダーも務めました。",
-      "今は富士通で、顧客数1,600万人のクレジットカードシステムを担当しています。2026年6月にクラウドへの移行を終え、保守チームのリーダーを務めたあと、12月に開発チームへ戻りました。",
+      "通信会社で、利用者が5,000万人を超える決済システムの開発と保守を担当しました。そのうち5年間はサブリーダーを務め、新入社員の教育も3年間担当しました。お客様と直接調整しながら、作業時間を減らす提案もしてきました。",
+      "富士通に転職した2025年3月から2026年6月までは、顧客数1,600万人のクレジットカードシステムのクラウド移行プロジェクトに所属しました。移行時には障害が40件ほどありましたが、2か月で25件を解決しました。移行を無事に終えると同時に保守チームのリーダーを務め、2026年12月からは再び開発チームで働いています。",
     ],
     jobs: [
       {
-        period: "2025年1月 – 現在",
+        period: "2025年3月 – 現在",
         company: "富士通株式会社",
         project: "クレジットカードシステムのクラウド移行・保守・開発",
         items: [
           "2026年12月 –　開発チームに参画",
           "2026年6月の移行後 – 11月　保守チーム（5名）のリーダー",
-          "2025年1月 – 2026年6月　クラウド基盤（AWS）への移行プロジェクトで移行設計とテストを担当し、移行を完了",
+          "2025年3月 – 2026年6月　クラウド基盤（AWS）への移行プロジェクトで移行設計とテストを担当し、移行を完了",
+          "移行時の障害約40件のうち、25件を2か月で解決",
         ],
         meta: [["規模", "顧客数1,600万人、保守チーム5名"], ["環境", "AWS、Java、Oracle、Hinemos（移行後のジョブ管理）"]],
       },
@@ -46,21 +47,22 @@ export const pages = {
         company: "パクテラ・テクノロジー・ジャパン株式会社",
         project: "大手通信会社の決済システム開発・保守",
         items: [
+          "サブリーダーを5年間務め、工数とタスクの管理、お客様との定例会議の司会と報告を担当",
+          "新入社員の教育を3年間担当",
           "決済、加盟店、ポイント、QR決済のサブシステムを担当（2017年 – 2022年）",
           "ログイン、ユーザ認証のサブシステムを担当（2021年から）",
           "DB更新やジョブネット修正などの小規模開発を年間約100件、お客様対応から実施まで担当",
           "ログ調査や仕様確認などの問い合わせに年間約150件対応",
           "障害対応、トラフィック急増時の監視と分析、内部統制への対応",
           "中国オフショア、福岡ニアショア、お客様の内製化の立ち上げで主担当",
-          "サブリーダーとして工数とタスクを管理し、お客様との定例会議で司会と報告を担当",
         ],
         meta: [["体制", "全体150名、自チーム約10名"], ["環境", "Linux、Windows、Java、Oracle 19c、千手、Redmine、JIRA、Confluence"]],
       },
     ],
     results: [
-      ["3人日の作業を0.5人日に", "100万件弱のエラーデータを抽出してほしいという依頼でした。何に使うデータなのかをお客様と先に話し、進め方を変えました。おかげで工数が減り、エラーの原因も見つかりました。"],
-      ["入社4か月目からお客様対応", "パートナー会社の外国籍の新入社員が、これほど早くお客様対応を任されたのは初めてでした。のちに定例会議の司会も務めました。"],
-      ["リーダーが5年ぶりの夏季休暇を取得", "チームのノウハウを検索できる共有ページにまとめ、定型作業の手順書を毎月1本ずつ書きました。特定の人がいなくても仕事が回るようになり、リーダーも休みを取れました。"],
+      ["3人日の作業を0.5人日に", "100万件弱のエラーデータを抽出してほしいという依頼でした。何に使うデータなのかをお客様と先に話し、進め方を変えました。おかげで作業時間が減り、エラーの原因も見つかりました。"],
+      ["入社4か月目からお客様対応", "日本語力を評価され、お客様対応を任されました。パートナー会社の外国籍の新入社員が、これほど早く任されたのは初めてでした。入社半年目からは、お客様との定例会議と社内の定例会議で司会を務めました。"],
+      ["リーダーが5年ぶりの夏季休暇を取得", "チームのノウハウを検索できる共有ページにまとめ、定期的に行う作業の手順書を毎月1本ずつ書きました。担当者が不在でも業務を進められるように改善しました。半年間の業務改善の結果、チームリーダーが5年ぶりに夏季休暇を取れました。"],
     ],
     skillHead: ["技術", "使用期間", "できること"],
     skillNote: "Hinemos以外は2024年10月時点の内容です。",
@@ -81,7 +83,7 @@ export const pages = {
       ["2026年1月", "AWS認定 クラウドプラクティショナー（CLF）", "合格"],
       ["2012年", "日本語能力試験 N1", "合格"],
     ],
-    notes: { text: "これまでのプロジェクトと、普段の仕事の進め方をNotionに書いています。本文は韓国語です。", link: "Notionで見る" },
+    notes: { text: "これまでのプロジェクトと、普段の仕事の進め方をNotionに書いています。\nまた、Claude Codeを使って個人で進めているプロジェクトも載せています。本文は韓国語です。", link: "Notionで見る" },
     contact: "お仕事のご相談は、メールでご連絡ください。",
   },
 
@@ -103,18 +105,19 @@ export const pages = {
       cutover: "June 2026: cloud migration completed",
     },
     about: [
-      "I developed and maintained a major telecom company’s payment system, which more than 50 million people use. I didn’t only write code: I worked directly with the client and suggested ways to save effort. I also trained new engineers and was the team’s sub-leader.",
-      "I’m now at Fujitsu, working on a credit card system with 16 million customers. We finished moving it to the cloud in June 2026. After that I led the maintenance team, and in December I went back to development.",
+      "I developed and maintained a major telecom company’s payment system, which more than 50 million people use. I was sub-leader for five of those years and trained new engineers for three. I also worked directly with the client and suggested ways to get work done in less time.",
+      "I moved to Fujitsu in March 2025 and worked until June 2026 on the cloud migration of a credit card system with 16 million customers. There were about 40 incidents during the migration, and 25 of them were resolved within two months. As the migration was successfully completed, I took on the role of maintenance team leader. Since December 2026 I’ve been back on the development team.",
     ],
     jobs: [
       {
-        period: "January 2025 – present",
+        period: "March 2025 – present",
         company: "Fujitsu Limited",
         project: "Credit card system: cloud migration, maintenance and development",
         items: [
           "From December 2026: development team",
           "After the June 2026 migration, to November: led the maintenance team of 5",
-          "January 2025 to June 2026: handled migration design and testing for the move to AWS, through to completion",
+          "March 2025 to June 2026: handled migration design and testing for the move to AWS, through to completion",
+          "Of about 40 incidents during the migration, 25 resolved within two months",
         ],
         meta: [["Scale", "16 million customers, maintenance team of 5"], ["Environment", "AWS, Java, Oracle, Hinemos (job management after the migration)"]],
       },
@@ -123,21 +126,22 @@ export const pages = {
         company: "Pactera Technology Japan Co., Ltd.",
         project: "Payment system development and maintenance for a major telecom company",
         items: [
+          "Sub-leader for five years: managed effort and tasks, and chaired and reported at regular client meetings",
+          "Trained new engineers for three years",
           "Covered the payment, merchant, points and QR payment subsystems (2017–2022)",
           "Covered the login and user authentication subsystems (from 2021)",
           "Handled about 100 small changes a year, such as database updates and job network fixes, from client discussion to release",
           "Answered about 150 enquiries a year through log analysis and specification checks",
           "Responded to incidents, monitored traffic surges and supported internal control audits",
           "Led the launch of offshore work in China, nearshore work in Fukuoka and the client’s move to in-house operation",
-          "As sub-leader, managed effort and tasks, and chaired and reported at regular client meetings",
         ],
         meta: [["Team", "About 10, within a project of 150"], ["Environment", "Linux, Windows, Java, Oracle 19c, Senju, Redmine, JIRA, Confluence"]],
       },
     ],
     results: [
-      ["Three days of work done in half a day", "A client asked us to extract nearly a million error records. I talked with them first about what the data was for, and we changed how we did the job. It took far less effort, and I found what was causing the errors too."],
-      ["Client-facing from the fourth month", "No non-Japanese new graduate from a partner company had been given client work that early before. Later I chaired the regular meetings too."],
-      ["Our leader’s first summer holiday in five years", "I put the team’s know-how on a shared page anyone could search, and wrote one guide a month for our routine tasks. Work no longer stopped when one person was away, so our leader could take time off."],
+      ["Three days of work done in half a day", "A client asked us to extract nearly a million error records. I talked with them first about what the data was for, and we changed how we did the job. It took far less time, and I found what was causing the errors too."],
+      ["Client-facing from the fourth month", "I was given client work because of my Japanese. No non-Japanese new graduate from a partner company had been given it that early before. From about six months in, I chaired the regular meetings, both with the client and in-house."],
+      ["Our leader’s first summer holiday in five years", "I put the team’s know-how on a shared page anyone could search, and wrote one guide a month for the tasks we ran regularly. This meant work could go ahead even when the person in charge was away. After six months of these improvements, our team leader was able to take a summer holiday for the first time in five years."],
     ],
     skillHead: ["Technology", "Used for", "Level"],
     skillNote: "As of October 2024, except Hinemos.",
@@ -158,7 +162,7 @@ export const pages = {
       ["January 2026", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
       ["2012", "Japanese-Language Proficiency Test N1", "Passed"],
     ],
-    notes: { text: "I’ve written about my projects and how I work on Notion, in Korean.", link: "View on Notion" },
+    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find a personal project I’m building with Claude Code. The pages are in Korean.", link: "View on Notion" },
     contact: "For work enquiries, please get in touch by email.",
   },
 
@@ -170,7 +174,7 @@ export const pages = {
     skip: "본문으로 이동",
     nav: { about: "소개", work: "경력", results: "성과", skills: "기술", education: "학력·자격", notes: "포트폴리오", contact: "연락처" },
     name: "고민주",
-    lead: "결제 시스템을 개발하고 유지보수해 왔고, 최근에는 클라우드 이행을 맡았던 엔지니어입니다.",
+    lead: "결제 시스템의 개발/유지보수,\n최근에는 클라우드 이행까지 맡았던 엔지니어입니다.",
     chart: {
       caption: "2014년부터의 경력",
       grad: "대학원",
@@ -180,18 +184,19 @@ export const pages = {
       cutover: "2026년 6월 클라우드 이행 완료",
     },
     about: [
-      "대형 통신사에서 이용자가 5,000만 명이 넘는 결제 시스템을 개발하고 유지보수했습니다. 개발만 하지 않고 고객과 직접 협의했고, 공수를 줄일 방법도 제안했습니다. 신입에게 기술을 가르쳤고, 서브리더도 맡았습니다.",
-      "지금은 후지쯔에서 고객이 1,600만 명인 신용카드 시스템을 맡고 있습니다. 2026년 6월에 클라우드 이행을 마치고 유지보수팀 리더로 일하다가, 12월에 개발팀으로 돌아왔습니다.",
+      "대형 통신사에서 이용자가 5,000만 명이 넘는 결제 시스템을 개발하고 유지보수했습니다. 그중 5년은 서브리더를 맡았고, 신입사원 교육도 3년 동안 담당했습니다. 고객과 직접 협의하면서 작업 시간을 줄일 방법도 제안했습니다.",
+      "후지쯔로 이직한 2025년 3월부터 2026년 6월까지는 고객이 1,600만 명인 신용카드 시스템의 클라우드 이행 프로젝트에서 일했습니다. 이행 당시 장애가 40건 정도 있었지만, 2달 만에 25건을 해결했습니다. 클라우드 이행을 무사히 마치는 동시에 유지보수팀 리더를 맡았고, 2026년 12월부터는 다시 개발팀 소속으로 일하고 있습니다.",
     ],
     jobs: [
       {
-        period: "2025년 1월 – 현재",
+        period: "2025년 3월 – 현재",
         company: "후지쯔 주식회사(富士通株式会社)",
         project: "신용카드 시스템 클라우드 이행·유지보수·개발",
         items: [
           "2026년 12월부터: 개발팀 합류",
           "2026년 6월 이행 후 11월까지: 유지보수팀(5명) 리더",
-          "2025년 1월부터 2026년 6월까지: 클라우드(AWS) 이행 프로젝트의 이행 설계와 테스트 담당, 이행 완료",
+          "2025년 3월부터 2026년 6월까지: 클라우드(AWS) 이행 프로젝트의 이행 설계와 테스트 담당, 이행 완료",
+          "이행 당시 장애 약 40건 중 25건을 2달 만에 해결",
         ],
         meta: [["규모", "고객 1,600만 명, 유지보수팀 5명"], ["환경", "AWS, Java, Oracle, Hinemos(이행 후 잡 관리)"]],
       },
@@ -200,21 +205,22 @@ export const pages = {
         company: "파크테라 테크놀로지 재팬 주식회사",
         project: "대형 통신사 결제 시스템 개발·유지보수",
         items: [
+          "서브리더 5년: 공수와 일정 관리, 고객 정례회의 진행과 보고",
+          "신입사원 교육 3년",
           "결제, 가맹점, 포인트, QR 결제 서브시스템 담당 (2017–2022년)",
           "로그인, 사용자 인증 서브시스템 담당 (2021년부터)",
           "DB 갱신, 잡넷 수정 같은 소규모 개발 연간 약 100건 (고객 협의부터 실행까지)",
           "로그 분석, 사양 확인 등 문의 대응 연간 약 150건",
           "장애 대응, 트래픽 급증 시 모니터링과 분석, 내부 통제 대응",
           "중국 오프쇼어, 후쿠오카 니어쇼어, 고객사 내재화 프로젝트의 착수 단계 주담당",
-          "서브리더로 공수와 일정 관리, 고객 정례회의 진행과 보고",
         ],
         meta: [["규모", "전체 150명, 소속 팀 약 10명"], ["환경", "Linux, Windows, Java, Oracle 19c, Senju(千手), Redmine, JIRA, Confluence"]],
       },
     ],
     results: [
-      ["3일 걸릴 작업을 반나절에", "100만 건 가까운 오류 데이터를 뽑아 달라는 요청이었습니다. 어디에 쓸 데이터인지 고객과 먼저 이야기해 보고 작업 방식을 바꿨습니다. 덕분에 공수가 줄었고, 오류가 난 원인도 찾았습니다."],
-      ["입사 4개월 차부터 고객 대응", "협력사의 외국인 신입이 이렇게 일찍 고객 대응을 맡은 것은 처음이었습니다. 나중에는 정례회의 진행도 맡았습니다."],
-      ["5년 만에 여름휴가를 간 리더", "팀의 노하우를 검색해서 찾을 수 있게 공유 페이지로 모으고, 정형 업무 절차서를 매달 한 편씩 썼습니다. 특정한 사람이 없어도 일이 돌아가게 되면서 리더도 휴가를 갈 수 있었습니다."],
+      ["3일 걸릴 작업을 반나절에", "100만 건 가까운 오류 데이터를 뽑아 달라는 요청이었습니다. 어디에 쓸 데이터인지 고객과 먼저 이야기해 보고 작업 방식을 바꿨습니다. 덕분에 작업 시간이 줄었고, 오류가 난 원인도 찾았습니다."],
+      ["입사 4개월 차부터 고객 대응", "일본어 실력을 인정받아 고객 대응을 맡았습니다. 협력사의 외국인 신입이 이렇게 일찍 맡은 것은 처음이었습니다. 입사 반년 차부터는 고객사와의 정기회의와 사내 정기회의의 사회를 맡았습니다."],
+      ["5년 만에 여름휴가를 간 리더", "팀의 노하우를 검색해서 찾을 수 있게 공유 페이지로 모으고, 정기적으로 실행하는 업무의 절차서를 매달 한 편씩 썼습니다. 담당자가 없어도 업무를 진행할 수 있도록 개선했습니다. 반년간 업무를 개선한 결과, 팀 리더가 5년 만에 여름휴가를 쓸 수 있었습니다."],
     ],
     skillHead: ["기술", "사용 기간", "수준"],
     skillNote: "Hinemos 외에는 2024년 10월 기준입니다.",
@@ -235,7 +241,7 @@ export const pages = {
       ["2026년 1월", "AWS Certified Cloud Practitioner(CLF)", "합격"],
       ["2012년", "일본어능력시험(JLPT) N1", "합격"],
     ],
-    notes: { text: "그동안 한 프로젝트와 제가 일하는 방식을 노션에 적어 두었습니다.", link: "노션에서 보기" },
+    notes: { text: "그동안 한 프로젝트와 제가 일하는 방식을 노션에 적어 두었습니다.\n또한, 클로드 코드를 이용해 개인적으로 진행하는 프로젝트도 노션에 함께 올려두었습니다.", link: "노션에서 보기" },
     contact: "일과 관련해 궁금한 점은 이메일로 편하게 연락해 주세요.",
   },
 };
