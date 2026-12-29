@@ -27,7 +27,7 @@ export const pages = {
     },
     about: [
       "利用者5,000万人を超える通信会社の決済システムで、開発と保守を担当してきました。自ら手を動かしながら、お客様との調整、工数削減の提案、新人への技術指導まで行い、サブリーダーも務めました。",
-      "現在は富士通でクレジットカードシステムに携わっています。クラウド基盤への移行プロジェクトは2026年6月に完了し、その後は保守チームのリーダーを経て、12月から開発チームに戻りました。",
+      "現在は富士通で、顧客数1,600万人のクレジットカードシステムに携わっています。クラウド基盤への移行プロジェクトは2026年6月に完了し、その後は保守チームのリーダーを経て、12月から開発チームに戻りました。",
     ],
     jobs: [
       {
@@ -39,7 +39,7 @@ export const pages = {
           "2026年6月の移行後 – 11月　保守チーム（10名）のリーダー",
           "2025年1月 – 2026年6月　クラウド基盤（AWS）への移行プロジェクトで移行設計とテストを担当し、移行を完了",
         ],
-        meta: [["環境", "AWS、Java、Oracle、Hinemos（移行後のジョブ管理）"]],
+        meta: [["規模", "顧客数1,600万人、保守チーム10名"], ["環境", "AWS、Java、Oracle、Hinemos（移行後のジョブ管理）"]],
       },
       {
         period: "2017年4月 – 2024年12月",
@@ -104,7 +104,7 @@ export const pages = {
     },
     about: [
       "I developed and maintained the payment system of a major telecom company, used by more than 50 million people. Alongside hands-on work, I dealt directly with the client, proposed ways to cut effort, trained new engineers and served as sub-leader.",
-      "I now work on a credit card system at Fujitsu. Its migration to the cloud was completed in June 2026. I then led the maintenance team, and returned to the development team in December.",
+      "I now work at Fujitsu on a credit card system with 16 million customers. Its migration to the cloud was completed in June 2026. I then led the maintenance team, and returned to the development team in December.",
     ],
     jobs: [
       {
@@ -116,7 +116,7 @@ export const pages = {
           "After the June 2026 migration, to November: led the maintenance team of 10",
           "January 2025 to June 2026: handled migration design and testing for the move to AWS, through to completion",
         ],
-        meta: [["Environment", "AWS, Java, Oracle, Hinemos (job management after the migration)"]],
+        meta: [["Scale", "16 million customers, maintenance team of 10"], ["Environment", "AWS, Java, Oracle, Hinemos (job management after the migration)"]],
       },
       {
         period: "April 2017 – December 2024",
@@ -181,7 +181,7 @@ export const pages = {
     },
     about: [
       "이용자가 5,000만 명이 넘는 대형 통신사의 결제 시스템을 개발하고 유지보수했습니다. 실무를 직접 맡으면서 고객 협의, 공수 절감 제안, 신입 기술 지도까지 담당했고 서브리더로도 일했습니다.",
-      "지금은 후지쯔에서 신용카드 시스템을 담당하고 있습니다. 클라우드 이행 프로젝트는 2026년 6월에 완료했습니다. 이후 유지보수팀 리더를 거쳐 12월부터 다시 개발팀에서 일하고 있습니다.",
+      "지금은 후지쯔에서 고객이 1,600만 명인 신용카드 시스템을 담당하고 있습니다. 클라우드 이행 프로젝트는 2026년 6월에 완료했습니다. 이후 유지보수팀 리더를 거쳐 12월부터 다시 개발팀에서 일하고 있습니다.",
     ],
     jobs: [
       {
@@ -193,7 +193,7 @@ export const pages = {
           "2026년 6월 이행 후 11월까지: 유지보수팀(10명) 리더",
           "2025년 1월부터 2026년 6월까지: 클라우드(AWS) 이행 프로젝트에서 이행 설계와 테스트를 담당해 이행 완료",
         ],
-        meta: [["환경", "AWS, Java, Oracle, Hinemos(이행 후 잡 관리)"]],
+        meta: [["규모", "고객 1,600만 명, 유지보수팀 10명"], ["환경", "AWS, Java, Oracle, Hinemos(이행 후 잡 관리)"]],
       },
       {
         period: "2017년 4월 – 2024년 12월",
