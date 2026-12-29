@@ -60,7 +60,7 @@ h1 { display: flex; align-items: center; gap: 2.5rem; white-space: nowrap; font-
 h1::after { content: ""; flex: 1; height: 1.5px; background: var(--peach); margin-right: calc(var(--gutter) * -1); }
 /* the rule is the desk: the laptop's bottom edge rests on it, and the hero leaves room for the head */
 .name { position: relative; z-index: 2; }
-.character { position: absolute; right: 7%; bottom: 50%; width: var(--w); height: auto; }
+.character { position: absolute; right: 0; bottom: 50%; width: var(--w); height: auto; }
 .lead { position: relative; z-index: 1; margin-top: 1rem; max-width: 36em; text-wrap: pretty; font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.65; }
 
 /* orange belongs to the name; it fades to beige before the chart text begins */
@@ -135,7 +135,6 @@ tbody td:nth-child(2) { white-space: nowrap; }
   .langs a { padding: .25rem .6rem; }
   h1 { gap: 1.25rem; }
   .hero { --w: clamp(2.3rem, 10vw, 4rem); }
-  .character { right: 0; }
   .chart li { grid-template-columns: 1fr; margin-top: .8rem; }
   .track { height: 2.1rem; }
   .bar { top: .3rem; bottom: .4rem; }
