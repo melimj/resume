@@ -4,7 +4,7 @@
 export const facts = {
   fujitsuStart: "2025-01", // 입사 연월. 예: "2025-01"
   email: "", // 공개할 이메일. 공개하지 않으려면 "" (빈 문자열)
-  notion: null, // 노션 게시 주소. 예: "https://....notion.site/...". null이면 시안에만 자리가 보이고 공개용에서는 숨깁니다. ""이면 항상 숨깁니다.
+  notion: "https://incongruous-cook-954.notion.site/Portfolio-445c7d6c273a8149a862d71e0955b6e6", // 노션 게시 주소. 예: "https://....notion.site/...". null이면 시안에만 자리가 보이고 공개용에서는 숨깁니다. ""이면 항상 숨깁니다.
 };
 
 export const pages = {
@@ -14,7 +14,7 @@ export const pages = {
     description: "決済システムの開発・保守とクラウド移行に携わるエンジニア、コ ミンジュの職務経歴です。",
     menu: "メニュー",
     skip: "本文へ移動",
-    nav: { about: "概要", work: "職務経歴", results: "取り組み", skills: "スキル", education: "学歴・資格", notes: "学習ノート", contact: "連絡先" },
+    nav: { about: "概要", work: "職務経歴", results: "取り組み", skills: "スキル", education: "学歴・資格", notes: "ポートフォリオ", contact: "連絡先" },
     name: "コ ミンジュ",
     lead: "決済システムの開発・保守と、クラウドへの移行に携わるエンジニアです。",
     chart: {
@@ -81,7 +81,7 @@ export const pages = {
       ["2026年1月", "AWS認定 クラウドプラクティショナー（CLF）", "合格"],
       ["2012年", "日本語能力試験 N1", "合格"],
     ],
-    notes: { text: "学んだことをNotionにまとめています。本文は韓国語です。", link: "Notionで見る" },
+    notes: { text: "担当したプロジェクトや仕事の進め方を、Notionにまとめました。本文は韓国語です。", link: "Notionで見る" },
     contact: "お仕事のご相談は、メールでご連絡ください。",
   },
 
@@ -91,7 +91,7 @@ export const pages = {
     description: "Work history of Koh Minju, an engineer working on payment systems and cloud migration.",
     menu: "Menu",
     skip: "Skip to content",
-    nav: { about: "Summary", work: "Experience", results: "Results", skills: "Skills", education: "Education", notes: "Notes", contact: "Contact" },
+    nav: { about: "Summary", work: "Experience", results: "Results", skills: "Skills", education: "Education", notes: "Portfolio", contact: "Contact" },
     name: "Koh Minju",
     lead: "Engineer working on payment systems, from development and maintenance to cloud migration.",
     chart: {
@@ -158,7 +158,7 @@ export const pages = {
       ["January 2026", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
       ["2012", "Japanese-Language Proficiency Test N1", "Passed"],
     ],
-    notes: { text: "I keep my study notes on Notion. They are written in Korean.", link: "View on Notion" },
+    notes: { text: "My projects and the way I work are written up on Notion, in Korean.", link: "View on Notion" },
     contact: "For work enquiries, please get in touch by email.",
   },
 
@@ -168,7 +168,7 @@ export const pages = {
     description: "결제 시스템 개발·유지보수와 클라우드 이행을 담당해 온 엔지니어 고민주의 직무경력서입니다.",
     menu: "메뉴",
     skip: "본문으로 이동",
-    nav: { about: "소개", work: "경력", results: "성과", skills: "기술", education: "학력·자격", notes: "노트", contact: "연락처" },
+    nav: { about: "소개", work: "경력", results: "성과", skills: "기술", education: "학력·자격", notes: "포트폴리오", contact: "연락처" },
     name: "고민주",
     lead: "결제 시스템의 개발과 유지보수, 클라우드 이행을 담당해 온 엔지니어입니다.",
     chart: {
@@ -235,7 +235,7 @@ export const pages = {
       ["2026년 1월", "AWS Certified Cloud Practitioner(CLF)", "합격"],
       ["2012년", "일본어능력시험(JLPT) N1", "합격"],
     ],
-    notes: { text: "공부한 내용을 노션에 정리하고 있습니다.", link: "노션에서 보기" },
+    notes: { text: "프로젝트와 일하는 방식을 노션에 정리했습니다.", link: "노션에서 보기" },
     contact: "업무 관련 문의는 이메일로 연락해 주세요.",
   },
 };

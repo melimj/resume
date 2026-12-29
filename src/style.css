@@ -127,6 +127,7 @@ tbody td:nth-child(2) { white-space: nowrap; }
   :root { --side: 100%; --label: 0px; }
   .js .menu { display: block; }
   .top { flex-wrap: wrap; }
+  .top { column-gap: .5rem; }
   .top nav { order: 3; width: 100%; flex-wrap: wrap; gap: .3rem 1.5rem; }
   .js .top nav { display: none; flex-direction: column; }
   .js .top nav.open { display: flex; }
