@@ -30,7 +30,7 @@ const bar = (label, start, end, cls = "", extra = "") =>
 const character = `<img class="character" src="../character.webp" width="320" height="454" alt="">`;
 
 // 이행 완료 시점에서 퍼져 나가는 선
-const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true"><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0"><stop offset=".3" stop-color="#b55e22"/><stop offset=".6" stop-color="#ffe6d2"/><stop offset=".8" stop-color="#ffe6d2" stop-opacity="0"/></linearGradient><g stroke="url(#ray)">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${170 + i * 45}" y2="0"/>`).join("")}</g></svg>`;
+const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true"><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0"><stop offset=".3" stop-color="#8a6248"/><stop offset=".6" stop-color="#a98768"/><stop offset=".8" stop-color="#a98768" stop-opacity="0"/></linearGradient><g stroke="url(#ray)">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${170 + i * 45}" y2="0"/>`).join("")}</g></svg>`;
 
 function chart(c) {
   const years = Array.from({ length: TO - FROM }, (_, i) => FROM + i);
