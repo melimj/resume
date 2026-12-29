@@ -76,8 +76,8 @@ export const pages = {
     education: [
       ["2014年4月 – 2017年3月", "一橋大学大学院 言語社会研究科", "修士課程 修了"],
       ["2008年3月 – 2013年7月", "ソウル女子大学 日語日文学科", "卒業"],
-      ["", "AWS認定 ソリューションアーキテクト – アソシエイト（SAA）", "合格"],
-      ["", "AWS認定 クラウドプラクティショナー（CLF）", "合格"],
+      ["2026年12月", "AWS認定 ソリューションアーキテクト – アソシエイト（SAA）", "合格"],
+      ["2026年1月", "AWS認定 クラウドプラクティショナー（CLF）", "合格"],
       ["2012年", "日本語能力試験 N1", "合格"],
     ],
     contact: "お仕事のご相談は、メールでご連絡ください。",
@@ -152,8 +152,8 @@ export const pages = {
     education: [
       ["April 2014 – March 2017", "Hitotsubashi University, Graduate School of Language and Society", "Master’s degree"],
       ["March 2008 – July 2013", "Seoul Women’s University, Japanese Language and Literature", "Bachelor’s degree"],
-      ["", "AWS Certified Solutions Architect – Associate (SAA)", "Passed"],
-      ["", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
+      ["December 2026", "AWS Certified Solutions Architect – Associate (SAA)", "Passed"],
+      ["January 2026", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
       ["2012", "Japanese-Language Proficiency Test N1", "Passed"],
     ],
     contact: "For work enquiries, please get in touch by email.",
@@ -228,8 +228,8 @@ export const pages = {
     education: [
       ["2014년 4월 – 2017년 3월", "히토쓰바시대학 대학원 언어사회연구과", "석사과정 졸업"],
       ["2008년 3월 – 2013년 7월", "서울여자대학교 일어일문학과", "졸업"],
-      ["", "AWS Certified Solutions Architect – Associate(SAA)", "합격"],
-      ["", "AWS Certified Cloud Practitioner(CLF)", "합격"],
+      ["2026년 12월", "AWS Certified Solutions Architect – Associate(SAA)", "합격"],
+      ["2026년 1월", "AWS Certified Cloud Practitioner(CLF)", "합격"],
       ["2012년", "일본어능력시험(JLPT) N1", "합격"],
     ],
     contact: "업무 관련 문의는 이메일로 연락해 주세요.",
