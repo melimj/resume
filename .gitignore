@@ -5,3 +5,5 @@
 .claude/
 .agents/
 skills-lock.json
+# 캐릭터 원본 이미지 (배경 지우기 전)
+Girl_typing_*.jpg

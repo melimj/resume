@@ -3,7 +3,7 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname, join, resolve, sep } from "node:path";
 const root = resolve("docs");
-const types = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript" };
+const types = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".webp": "image/webp" };
 createServer(async (req, res) => {
   try {
     let p = join(root, decodeURIComponent(new URL(req.url, "http://x").pathname));

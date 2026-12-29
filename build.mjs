@@ -5,7 +5,7 @@ import { facts, pages } from "./content.mjs";
 
 const release = process.argv.includes("--release");
 const langs = Object.keys(pages);
-const sections = ["about", "work", "results", "skills", "education", "contact"];
+const sections = ["about", "work", "results", "skills", "education", "notes", "contact"];
 const strings = (v) => (typeof v === "string" ? [v] : Object.values(v).flatMap(strings));
 
 if (release) {
@@ -26,14 +26,8 @@ const at = (ym) => { const [y, m] = ym.split("-").map(Number); return ((y + (m -
 const bar = (label, start, end, cls = "", extra = "") =>
   `<li><span class="bar-label">${t(label)}</span><span class="track"><span class="bar ${cls}" style="left:${at(start).toFixed(2)}%;width:${(at(end) - at(start)).toFixed(2)}%"></span>${extra}</span></li>`;
 
-// 이름 옆 선 위에 앉은 구름 (클라우드 이행). 선의 높이는 y=104
-const cloud = `<svg class="cloud" viewBox="0 0 164 128" aria-hidden="true">
-<g class="legs"><path d="M66 100v17M98 100v17"/><path class="shoes" d="M61 119h6M97 119h6"/></g>
-<g class="puff"><circle cx="44" cy="74" r="29"/><circle cx="80" cy="50" r="40"/><circle cx="120" cy="71" r="32"/><rect x="15" y="66" width="137" height="38" rx="19"/></g>
-<g class="cheeks"><ellipse cx="57" cy="75" rx="7.5" ry="4.8"/><ellipse cx="107" cy="75" rx="7.5" ry="4.8"/></g>
-<g class="eyes"><ellipse cx="68" cy="63" rx="3.8" ry="5"/><ellipse cx="96" cy="63" rx="3.8" ry="5"/></g>
-<path class="smile" d="M75 72q7 7.5 14 0"/>
-</svg>`;
+// 이름 옆 선을 책상 삼아 노트북을 쓰는 캐릭터 (장식이므로 alt는 비움)
+const character = `<img class="character" src="../character.webp" width="320" height="454" alt="">`;
 
 // 이행 완료 시점에서 퍼져 나가는 선
 const rays = `<svg class="rays" viewBox="0 0 800 600" aria-hidden="true"><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="0"><stop offset=".3" stop-color="#b55e22"/><stop offset=".6" stop-color="#ffe6d2"/><stop offset=".8" stop-color="#ffe6d2" stop-opacity="0"/></linearGradient><g stroke="url(#ray)">${Array.from({ length: 15 }, (_, i) => `<line x1="640" y1="600" x2="${170 + i * 45}" y2="0"/>`).join("")}</g></svg>`;
@@ -58,7 +52,9 @@ const row = (id, p, body) => `<section id="${id}"><h2>${t(p.nav[id])}</h2><div c
 function page(lang) {
   const p = pages[lang];
   const email = facts.email === null ? "<mark>email</mark>" : `<a class="mail" href="mailto:${esc(facts.email)}">${esc(facts.email)}</a>`;
-  const shown = sections.filter((s) => s !== "contact" || facts.email !== "");
+  const notion = facts.notion ? `<a class="notion" href="${esc(facts.notion)}">${t(p.notes.link)}</a>` : `<mark>${t(p.notes.link)}</mark>`;
+  const hidden = { contact: facts.email === "", notes: facts.notion === "" || (release && facts.notion === null) };
+  const shown = sections.filter((s) => !hidden[s]);
   const body = {
     about: () => p.about.map((x) => `<p>${t(x)}</p>`).join(""),
     work: () => p.jobs.map((j) => `<article><div class="side"><p class="period">${t(j.period)}</p><h3>${t(j.company)}</h3>
@@ -67,6 +63,7 @@ function page(lang) {
     results: () => p.results.map(([h, x]) => `<article><h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
     skills: () => `<table><thead><tr>${p.skillHead.map((h) => `<th scope="col">${t(h)}</th>`).join("")}</tr></thead><tbody>${p.skills.map(([a, b, c]) => `<tr><th scope="row">${t(a)}</th><td>${t(b)}</td><td>${t(c)}</td></tr>`).join("")}</tbody></table><p class="note">${t(p.skillNote)}</p>`,
     education: () => p.education.map(([d, h, x]) => `<article>${d ? `<p class="period">${t(d)}</p>` : ""}<h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
+    notes: () => `<p>${t(p.notes.text)}</p><p>${notion}</p>`,
     contact: () => `<p>${t(p.contact)}</p><p>${email}</p>`,
   };
   return `<!DOCTYPE html>
@@ -91,7 +88,7 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="../${l}/">`).joi
 <div class="langs">${langs.map((l) => `<a href="../${l}/" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="page"' : ""}>${pages[l].label}</a>`).join("")}</div>
 </header>
 <main id="main">
-<div class="hero"><div class="name"><h1>${t(p.name)}</h1>${cloud}</div><p class="lead">${t(p.lead)}</p>
+<div class="hero"><div class="name"><h1>${t(p.name)}</h1>${character}</div><p class="lead">${t(p.lead)}</p>
 ${chart(p.chart)}</div>
 ${shown.map((s) => row(s, p, body[s]())).join("\n")}
 </main>
@@ -111,5 +108,5 @@ writeFileSync("docs/index.html", `<!DOCTYPE html>
 <body>${langs.map((l) => `<p><a href="${l}/">${pages[l].label}</a></p>`).join("")}</body></html>
 `);
 writeFileSync("docs/.nojekyll", "");
-for (const f of ["style.css", "site.js"]) copyFileSync(`src/${f}`, `docs/${f}`);
+for (const f of ["style.css", "site.js", "character.webp"]) copyFileSync(`src/${f}`, `docs/${f}`);
 console.log(release ? "공개용 빌드 완료: docs/" : "시안 빌드 완료: docs/");
