@@ -52,8 +52,9 @@ const row = (id, p, body) => `<section id="${id}"><h2>${t(p.nav[id])}</h2><div c
 function page(lang) {
   const p = pages[lang];
   const email = facts.email === null ? "<mark>email</mark>" : `<a class="mail" href="mailto:${esc(facts.email)}">${esc(facts.email)}</a>`;
-  const notion = facts.notion ? `<a class="notion" href="${esc(facts.notion)}">${t(p.notes.link)}</a>` : `<mark>${t(p.notes.link)}</mark>`;
-  const hidden = { contact: facts.email === "", notes: facts.notion === "" || (release && facts.notion === null) };
+  const url = facts.notion[lang];
+  const notion = url ? `<a class="notion" href="${esc(url)}">${t(p.notes.link)}</a>` : `<mark>${t(p.notes.link)}</mark>`;
+  const hidden = { contact: facts.email === "", notes: url === "" || (release && url === null) };
   const shown = sections.filter((s) => !hidden[s]);
   const body = {
     about: () => p.about.map((x) => `<p>${t(x)}</p>`).join(""),

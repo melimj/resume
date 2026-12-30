@@ -4,7 +4,12 @@
 export const facts = {
   fujitsuStart: "2025-03", // 입사 연월. 예: "2025-01"
   email: "", // 공개할 이메일. 공개하지 않으려면 "" (빈 문자열)
-  notion: "https://incongruous-cook-954.notion.site/Portfolio-445c7d6c273a8149a862d71e0955b6e6", // 노션 게시 주소. 예: "https://....notion.site/...". null이면 시안에만 자리가 보이고 공개용에서는 숨깁니다. ""이면 항상 숨깁니다.
+  // 언어별 노션 게시 주소. null이면 시안에만 자리가 보이고 공개용에서는 숨깁니다. ""이면 항상 숨깁니다.
+  notion: {
+    en: "https://incongruous-cook-954.notion.site/English-446c7d6c273a81be9e01c62d1edc564d",
+    ja: "https://incongruous-cook-954.notion.site/446c7d6c273a8146997df8e1ee9880c8",
+    ko: "https://incongruous-cook-954.notion.site/446c7d6c273a816eba60da199f254469",
+  },
 };
 
 export const pages = {
@@ -83,7 +88,7 @@ export const pages = {
       ["2026年1月", "AWS認定 クラウドプラクティショナー（CLF）", "合格"],
       ["2026年12月", "AWS認定 ソリューションアーキテクト – アソシエイト（SAA）", "合格"],
     ],
-    notes: { text: "これまでのプロジェクトと、普段の仕事の進め方をNotionに書いています。\nまた、Claude Codeを使って個人で進めているプロジェクトも載せています。本文は韓国語です。", link: "Notionで見る" },
+    notes: { text: "これまでのプロジェクトと、普段の仕事の進め方をNotionに書いています。\nまた、Claude Codeを使って個人で進めているプロジェクトも載せています。", link: "Notionで見る" },
     contact: "お仕事のご相談は、メールでご連絡ください。",
   },
 
@@ -162,7 +167,7 @@ export const pages = {
       ["January 2026", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
       ["December 2026", "AWS Certified Solutions Architect – Associate (SAA)", "Passed"],
     ],
-    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find a personal project I’m building with Claude Code. The pages are in Korean.", link: "View on Notion" },
+    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find a personal project I’m building with Claude Code.", link: "View on Notion" },
     contact: "For work enquiries, please get in touch by email.",
   },
 
