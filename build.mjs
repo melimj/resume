@@ -64,7 +64,7 @@ function page(lang) {
     results: () => p.results.map(([h, x]) => `<article><h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
     skills: () => `<table><thead><tr>${p.skillHead.map((h) => `<th scope="col">${t(h)}</th>`).join("")}</tr></thead><tbody>${p.skills.map(([a, b, c]) => `<tr><th scope="row">${t(a)}</th><td>${t(b)}</td><td>${t(c)}</td></tr>`).join("")}</tbody></table><p class="note">${t(p.skillNote)}</p>`,
     education: () => p.education.map(([d, h, x]) => `<article>${d ? `<p class="period">${t(d)}</p>` : ""}<h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
-    notes: () => `<p>${t(p.notes.text)}</p><p>${notion}</p>`,
+    notes: () => `<p>${t(p.notes.text)}</p><p>${notion}</p><p><a class="notion" href="${esc(facts.github)}">${t(p.notes.github)}</a></p>`,
     contact: () => `<p>${t(p.contact)}</p><p>${email}</p>`,
   };
   return `<!DOCTYPE html>

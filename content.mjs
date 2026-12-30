@@ -2,6 +2,7 @@
 // [[...]] 는 아직 확인이 필요한 내용입니다. 하나라도 남아 있으면 공개용 빌드가 멈춥니다.
 
 export const facts = {
+  github: "https://github.com/melimj/portfolio-docs", // 설계서·테스트 항목 저장소
   fujitsuStart: "2025-03", // 입사 연월. 예: "2025-01"
   email: "", // 공개할 이메일. 공개하지 않으려면 "" (빈 문자열)
   // 언어별 노션 게시 주소. null이면 시안에만 자리가 보이고 공개용에서는 숨깁니다. ""이면 항상 숨깁니다.
@@ -88,7 +89,7 @@ export const pages = {
       ["2026年1月", "AWS認定 クラウドプラクティショナー（CLF）", "合格"],
       ["2026年12月", "AWS認定 ソリューションアーキテクト – アソシエイト（SAA）", "合格"],
     ],
-    notes: { text: "これまでのプロジェクトと、普段の仕事の進め方をNotionに書いています。\nまた、Claude Codeを使って個人で進めているプロジェクトも載せています。", link: "Notionで見る" },
+    notes: { text: "これまでのプロジェクトと、普段の仕事の進め方をNotionに書いています。\nまた、Claude Codeを使って個人で進めているプロジェクトも載せています。", link: "Notionで見る", github: "設計書とテスト項目をGitHubで見る" },
     contact: "お仕事のご相談は、メールでご連絡ください。",
   },
 
@@ -167,7 +168,7 @@ export const pages = {
       ["January 2026", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
       ["December 2026", "AWS Certified Solutions Architect – Associate (SAA)", "Passed"],
     ],
-    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find a personal project I’m building with Claude Code.", link: "View on Notion" },
+    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find a personal project I’m building with Claude Code.", link: "View on Notion", github: "Design documents and test items on GitHub" },
     contact: "For work enquiries, please get in touch by email.",
   },
 
@@ -246,7 +247,7 @@ export const pages = {
       ["2026년 1월", "AWS Certified Cloud Practitioner(CLF)", "합격"],
       ["2026년 12월", "AWS Certified Solutions Architect – Associate(SAA)", "합격"],
     ],
-    notes: { text: "그동안 한 프로젝트와 제가 일하는 방식을 노션에 적어 두었습니다.\n또한, 클로드 코드를 이용해 개인적으로 진행하는 프로젝트도 노션에 함께 올려두었습니다.", link: "노션에서 보기" },
+    notes: { text: "그동안 한 프로젝트와 제가 일하는 방식을 노션에 적어 두었습니다.\n또한, 클로드 코드를 이용해 개인적으로 진행하는 프로젝트도 노션에 함께 올려두었습니다.", link: "노션에서 보기", github: "GitHub에서 설계서·테스트 항목 보기" },
     contact: "일과 관련해 궁금한 점은 이메일로 편하게 연락해 주세요.",
   },
 };
