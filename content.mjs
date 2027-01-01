@@ -153,7 +153,7 @@ export const pages = {
           desc: "30〜40代の働く女性向けに、イラストのコーデリールを作るプロジェクトです。",
           items: [
             "調査・企画・絵・検品・予約の5工程に分け、サイズや価格表示などのルールはプログラムで確認",
-            "試作リール3本を制作、投稿はこれから。自動テスト48件に合格",
+            "試作リール3本を制作、投稿はこれから。自動テスト59件に合格",
           ],
           tools: "Python、HyperFrames（HTMLから動画を作るツール）",
         },
@@ -309,7 +309,7 @@ export const pages = {
           desc: "Illustrated outfit reels for working women in their 30s and 40s.",
           items: [
             "Split into five stages (research, planning, pictures, review, scheduling); code checks rules such as sizes and no prices on screen",
-            "Three trial reels made, nothing posted yet; 48 automated tests pass",
+            "Three trial reels made, nothing posted yet; 59 automated tests pass",
           ],
           tools: "Python, HyperFrames (a tool that turns HTML into video)",
         },
@@ -465,7 +465,7 @@ export const pages = {
           desc: "30~40대 일하는 여성을 위한 일러스트 코디 릴스를 만드는 프로젝트입니다.",
           items: [
             "조사·기획·그림·검수·예약 5단계로 나누고, 사이즈와 가격 표시 같은 규칙은 프로그램이 검사",
-            "시험 릴스 3편 제작, 게시 전. 자동 테스트 48개 통과",
+            "시험 릴스 3편 제작, 게시 전. 자동 테스트 59개 통과",
           ],
           tools: "Python, HyperFrames(HTML을 영상으로 만드는 도구)",
         },
