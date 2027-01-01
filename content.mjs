@@ -20,7 +20,7 @@ export const pages = {
     description: "決済システムの開発・保守とクラウド移行に携わるエンジニア、コ ミンジュの職務経歴です。",
     menu: "メニュー",
     skip: "本文へ移動",
-    nav: { about: "概要", work: "職務経歴", results: "取り組み", skills: "スキル", education: "学歴・資格", notes: "ポートフォリオ", contact: "連絡先" },
+    nav: { about: "概要", work: "職務経歴", results: "取り組み", skills: "スキル", personal: "個人プロジェクト", education: "学歴・資格", notes: "ポートフォリオ", contact: "連絡先" },
     name: "コ ミンジュ",
     lead: "決済システムの開発・保守を長く担当し、最近はクラウド移行に携わったエンジニアです。",
     chart: {
@@ -82,6 +82,17 @@ export const pages = {
       ["Python", "1年", "簡単なツールを開発できる"],
       ["Windows", "10年", "導入と設定ができる"],
     ],
+    personal: {
+      period: "2027年1月 – 現在",
+      title: "通勤コーデのリール制作を自動化",
+      desc: "30〜40代の働く女性向けに、イラストのコーデリールを作る個人プロジェクトです。Claude Codeを使って開発しています。",
+      items: [
+          "調査・企画・絵・検品・予約の5工程に分け、予約タスクでつなぐ構成",
+          "サイズや価格表示などのルールはプログラムで確認",
+          "Python、HyperFrames（HTMLから動画を作るツール）",
+          "現在：試作リール3本を制作、投稿はこれから",
+      ],
+    },
     education: [
       ["2008年3月 – 2013年7月", "ソウル女子大学 日語日文学科", "卒業"],
       ["2012年", "日本語能力試験 N1", "合格"],
@@ -99,7 +110,7 @@ export const pages = {
     description: "Work history of Koh Minju, an engineer working on payment systems and cloud migration.",
     menu: "Menu",
     skip: "Skip to content",
-    nav: { about: "Summary", work: "Experience", results: "Results", skills: "Skills", education: "Education", notes: "Portfolio", contact: "Contact" },
+    nav: { about: "Summary", work: "Experience", results: "Results", skills: "Skills", personal: "Personal project", education: "Education", notes: "Portfolio", contact: "Contact" },
     name: "Koh Minju",
     lead: "I’m an engineer. I’ve spent most of my career building and maintaining payment systems, and more recently worked on a cloud migration.",
     chart: {
@@ -161,6 +172,17 @@ export const pages = {
       ["Python", "1 year", "Can develop simple tools"],
       ["Windows", "10 years", "Can install and configure"],
     ],
+    personal: {
+      period: "January 2027 – present",
+      title: "Automating work outfit reels",
+      desc: "A personal project that makes illustrated outfit reels for working women in their 30s and 40s, developed with Claude Code.",
+      items: [
+          "Split into five stages (research, planning, pictures, review, scheduling) linked by scheduled tasks",
+          "Code checks rules such as sizes and no prices on screen",
+          "Python and HyperFrames (a tool that turns HTML into video)",
+          "So far: three trial reels made, nothing posted yet",
+      ],
+    },
     education: [
       ["March 2008 – July 2013", "Seoul Women’s University, Japanese Language and Literature", "Bachelor’s degree"],
       ["2012", "Japanese-Language Proficiency Test N1", "Passed"],
@@ -178,7 +200,7 @@ export const pages = {
     description: "결제 시스템 개발·유지보수와 클라우드 이행을 담당해 온 엔지니어 고민주의 직무경력서입니다.",
     menu: "메뉴",
     skip: "본문으로 이동",
-    nav: { about: "소개", work: "경력", results: "성과", skills: "기술", education: "학력·자격", notes: "포트폴리오", contact: "연락처" },
+    nav: { about: "소개", work: "경력", results: "성과", skills: "기술", personal: "개인 프로젝트", education: "학력·자격", notes: "포트폴리오", contact: "연락처" },
     name: "고민주",
     lead: "결제 시스템의 개발/유지보수,\n최근에는 클라우드 이행까지 맡았던 엔지니어입니다.",
     chart: {
@@ -240,6 +262,17 @@ export const pages = {
       ["Python", "1년", "간단한 도구 개발 가능"],
       ["Windows", "10년", "설치와 설정 가능"],
     ],
+    personal: {
+      period: "2027년 1월 – 현재",
+      title: "출근 코디 릴스 제작 자동화",
+      desc: "30~40대 일하는 여성을 위한 일러스트 코디 릴스를 만드는 개인 프로젝트입니다. Claude Code로 개발하고 있습니다.",
+      items: [
+          "조사·기획·그림·검수·예약을 5단계로 나눠 예약 작업으로 연결하는 구성",
+          "사이즈, 가격 표시 같은 규칙은 프로그램이 검사",
+          "Python, HyperFrames(HTML을 영상으로 만드는 도구)",
+          "현재: 시험 릴스 3편 제작, 게시 전",
+      ],
+    },
     education: [
       ["2008년 3월 – 2013년 7월", "서울여자대학교 일어일문학과", "졸업"],
       ["2012년", "일본어능력시험(JLPT) N1", "합격"],

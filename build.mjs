@@ -5,7 +5,7 @@ import { facts, pages } from "./content.mjs";
 
 const release = process.argv.includes("--release");
 const langs = ["en", "ko", "ja"]; // 언어 메뉴 순서
-const sections = ["about", "work", "results", "skills", "education", "notes", "contact"];
+const sections = ["about", "work", "results", "skills", "personal", "education", "notes", "contact"];
 const strings = (v) => (typeof v === "string" ? [v] : Object.values(v).flatMap(strings));
 
 if (release) {
@@ -63,6 +63,7 @@ function page(lang) {
 <div class="main"><p class="project">${t(j.project)}</p><ul>${j.items.map((i) => `<li>${t(i)}</li>`).join("")}</ul></div></article>`).join(""),
     results: () => p.results.map(([h, x]) => `<article><h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
     skills: () => `<table><thead><tr>${p.skillHead.map((h) => `<th scope="col">${t(h)}</th>`).join("")}</tr></thead><tbody>${p.skills.map(([a, b, c]) => `<tr><th scope="row">${t(a)}</th><td>${t(b)}</td><td>${t(c)}</td></tr>`).join("")}</tbody></table><p class="note">${t(p.skillNote)}</p>`,
+    personal: () => { const x = p.personal; return `<article><p class="period">${t(x.period)}</p><h3>${t(x.title)}</h3><p>${t(x.desc)}</p><ul>${x.items.map((i) => `<li>${t(i)}</li>`).join("")}</ul></article>`; },
     education: () => p.education.map(([d, h, x]) => `<article>${d ? `<p class="period">${t(d)}</p>` : ""}<h3>${t(h)}</h3><p>${t(x)}</p></article>`).join(""),
     notes: () => `<p>${t(p.notes.text)}</p><p>${notion}</p><p><a class="notion" href="${esc(facts.github)}">${t(p.notes.github)}</a></p>`,
     contact: () => `<p>${t(p.contact)}</p><p>${email}</p>`,

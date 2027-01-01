@@ -92,6 +92,10 @@ h3 { font-size: 1.3125rem; line-height: 1.5; font-weight: 700; }
 article + article { margin-top: 2rem; }
 .period { color: var(--soft); font-size: .9375rem; }
 #results h3 + p { margin-top: .3rem; }
+#personal h3 + p { margin-top: .3rem; }
+#personal ul { padding-left: 1.15em; margin-top: 1rem; }
+#personal li { padding-left: .2em; margin-top: .5rem; line-height: 1.7; }
+#personal li::marker { color: var(--knit); }
 
 /* work: employer on a deeper sand panel, duties beside it */
 #work { display: block; border-top: 0; background: linear-gradient(90deg, var(--sand) var(--side), var(--paper) 0); }
@@ -184,7 +188,7 @@ tbody td:nth-child(2) { white-space: nowrap; }
   article + article { margin-top: 3mm; }
   .main ul { margin-top: 1mm; }
   .main li { margin-top: .6mm; line-height: 1.5; }
-  .main li, tr, #results article, #education article { break-inside: avoid; }
+  .main li, tr, #results article, #education article, #personal article { break-inside: avoid; }
   th, td { padding: 1mm 3mm 1mm 0; }
   .notion { margin-top: 1mm; }
   .notion::after { content: " (" attr(href) ")"; font-weight: 400; }
