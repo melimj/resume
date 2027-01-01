@@ -83,14 +83,80 @@ export const pages = {
       ["Windows", "10年", "導入と設定ができる"],
     ],
     personal: {
-      period: "2027年1月 – 現在",
-      title: "通勤コーデのリール制作を自動化",
-      desc: "30〜40代の働く女性向けに、イラストのコーデリールを作る個人プロジェクトです。Claude Codeを使って開発しています。",
-      items: [
-          "調査・企画・絵・検品・予約の5工程に分け、予約タスクでつなぐ構成",
-          "サイズや価格表示などのルールはプログラムで確認",
-          "Python、HyperFrames（HTMLから動画を作るツール）",
-          "現在：試作リール3本を制作、投稿はこれから",
+      intro: "Claude Codeを使って開発・運用している個人プロジェクトです。公開しているものも、試作中のものもあります。",
+      toolLabel: "使用ツール：",
+      list: [
+        {
+          period: "2026年12月 – 現在",
+          title: "七人の小人：クレイ運動リールの自動制作",
+          desc: "すきま時間にできる運動を、クレイの小人が紹介する縦型動画です。台本からInstagram・YouTubeの予約までを自動化しました。",
+          items: [
+            "作業を5つのセッションに分け、状態ファイルで引き継ぐ構成。途中で止まっても、その工程から再開",
+            "予約の重複防止と、検品に通らない動画は投稿しないルールを設定",
+          ],
+          tools: "Claude Code、Google Flow、Node.js、PowerShell、Buffer",
+        },
+        {
+          period: "2026年12月 – 現在",
+          title: "東京ワーママ漫画：Instagram漫画の自動制作",
+          desc: "東京で働く母うさぎの一日を描くInstagram漫画です。台本、画像、検品、投稿予約、結果の記録を5工程でつないでいます。",
+          items: [
+            "絵の中の文字、キャラクター、個人情報を投稿前に検品",
+            "2回不合格になった回は保留にして通知",
+          ],
+          tools: "Claude Code、Google Flow、Canva、Buffer、Notion",
+        },
+        {
+          period: "2026年12月 – 現在",
+          title: "おばけえほん：子どもの絵が動くお話アプリ",
+          desc: "子どもがiPadで描いたおばけが動き、選んだ答えでお話が変わる絵本アプリです。韓国語と日本語で公開しています。",
+          items: [
+            "お話100編、選択2回、結末3種類。絵と記録は端末の中だけに保存",
+            "ルールと画面のコードを分け、自動テスト281件に合格",
+          ],
+          tools: "HTML、CSS、JavaScript（フレームワークなし）、IndexedDB、GitHub Pages",
+        },
+        {
+          period: "2026年12月 – 現在",
+          title: "ohmymoney：経済カードニュースの自動制作",
+          desc: "経済ニュースが手取りにどう影響するかを伝える、日本語のInstagramカードニュースです。",
+          items: [
+            "数字は官公庁や日本銀行などの一次資料で確認し、出典を記載",
+            "作る側（Claude）と検品する側（GPT）を分け、検品後に内容が変わったものは予約しない仕組み",
+          ],
+          tools: "Claude Code、Codex CLI、Node.js、Buffer",
+        },
+        {
+          period: "2026年12月 – 現在",
+          title: "AI自動化の運用改善",
+          desc: "複数の自動制作プロジェクトで、AIツールの無料枠を分け合うための運用ルールを整えました。",
+          items: [
+            "ツールの優先順位、切り替えの条件、止める条件を明文化",
+            "生成前に残りの枠を確認し、生成後に使用量を記録する共用の台帳を作成",
+            "制作を夜の時間帯に集約し、投稿回数を無料枠に合わせて見直し",
+          ],
+          tools: "Claude Code、Python",
+        },
+        {
+          period: "2027年1月 – 現在",
+          title: "ソンイのおやすみ童話：創作童話の動画制作",
+          desc: "寝る前に見る創作童話の動画です。絵、朗読、字幕を、自作のプログラムで横型と縦型の動画にまとめます。",
+          items: [
+            "1話目をYouTubeで公開",
+            "2話目からの自動制作は準備済みで、実行はこれから。自動テスト23件に合格",
+          ],
+          tools: "Python、ffmpeg、Google Flow、Fish Audio",
+        },
+        {
+          period: "2027年1月 – 現在",
+          title: "通勤コーデリール：コーデ動画の制作",
+          desc: "30〜40代の働く女性向けに、イラストのコーデリールを作るプロジェクトです。",
+          items: [
+            "調査・企画・絵・検品・予約の5工程に分け、サイズや価格表示などのルールはプログラムで確認",
+            "試作リール3本を制作、投稿はこれから。自動テスト45件に合格",
+          ],
+          tools: "Python、HyperFrames（HTMLから動画を作るツール）",
+        },
       ],
     },
     education: [
@@ -110,7 +176,7 @@ export const pages = {
     description: "Work history of Koh Minju, an engineer working on payment systems and cloud migration.",
     menu: "Menu",
     skip: "Skip to content",
-    nav: { about: "Summary", work: "Experience", results: "Results", skills: "Skills", personal: "Personal project", education: "Education", notes: "Portfolio", contact: "Contact" },
+    nav: { about: "Summary", work: "Experience", results: "Results", skills: "Skills", personal: "Personal projects", education: "Education", notes: "Portfolio", contact: "Contact" },
     name: "Koh Minju",
     lead: "I’m an engineer. I’ve spent most of my career building and maintaining payment systems, and more recently worked on a cloud migration.",
     chart: {
@@ -173,14 +239,80 @@ export const pages = {
       ["Windows", "10 years", "Can install and configure"],
     ],
     personal: {
-      period: "January 2027 – present",
-      title: "Automating work outfit reels",
-      desc: "A personal project that makes illustrated outfit reels for working women in their 30s and 40s, developed with Claude Code.",
-      items: [
-          "Split into five stages (research, planning, pictures, review, scheduling) linked by scheduled tasks",
-          "Code checks rules such as sizes and no prices on screen",
-          "Python and HyperFrames (a tool that turns HTML into video)",
-          "So far: three trial reels made, nothing posted yet",
+      intro: "These are personal projects that I build and run with Claude Code. Some are public and some are still being tested.",
+      toolLabel: "Tools: ",
+      list: [
+        {
+          period: "December 2026 – present",
+          title: "Seven Dwarfs: automated clay workout reels",
+          desc: "Short vertical videos in which clay dwarfs show exercises for spare moments. Everything from the script to scheduling on Instagram and YouTube is automated.",
+          items: [
+            "Split into five sessions that hand over through a status file, so a stopped run resumes from the same stage",
+            "Guards against duplicate scheduling; videos that fail review are not posted",
+          ],
+          tools: "Claude Code, Google Flow, Node.js, PowerShell, Buffer",
+        },
+        {
+          period: "December 2026 – present",
+          title: "Tokyo Working Mom Toon: automated Instagram comics",
+          desc: "An Instagram comic about the daily life of a rabbit mom who works in Tokyo. Five stages cover the script, pictures, review, scheduling and results.",
+          items: [
+            "Text in the pictures, characters and personal information are checked before posting",
+            "An episode that fails review twice is put on hold and I’m notified",
+          ],
+          tools: "Claude Code, Google Flow, Canva, Buffer, Notion",
+        },
+        {
+          period: "December 2026 – present",
+          title: "Obake Picture Book: a story app where a child’s drawings move",
+          desc: "A picture book app where a little ghost (obake) drawn on an iPad comes to life, and the story changes with the answers a child picks. It’s public, in Korean and Japanese.",
+          items: [
+            "100 stories with two choices and three endings each; all data stays on the device",
+            "Rules are kept apart from screen code and pass 281 automated tests",
+          ],
+          tools: "HTML, CSS, JavaScript (no framework), IndexedDB, GitHub Pages",
+        },
+        {
+          period: "December 2026 – present",
+          title: "ohmymoney: automated Japanese money carousels",
+          desc: "Instagram carousels in Japanese that explain how economic news affects take-home pay.",
+          items: [
+            "Figures are checked against primary sources such as government offices and the Bank of Japan, and the source is shown",
+            "One AI makes the posts (Claude) and another reviews them (GPT); anything changed after review is not scheduled",
+          ],
+          tools: "Claude Code, Codex CLI, Node.js, Buffer",
+        },
+        {
+          period: "December 2026 – present",
+          title: "Improving how the AI automation runs",
+          desc: "Operating rules that let several automated projects share the free limits of the same AI tools.",
+          items: [
+            "Wrote down the order of tools, when to switch and when to stop",
+            "Built a shared ledger to check what’s left before generating and record what was used",
+            "Moved production to the evening and matched the number of posts to the free limits",
+          ],
+          tools: "Claude Code, Python",
+        },
+        {
+          period: "January 2027 – present",
+          title: "Songi’s Bedtime Stories: making original story videos",
+          desc: "Videos of original stories to watch before going to sleep. My own program combines the pictures, narration and subtitles into landscape and vertical videos.",
+          items: [
+            "First episode published on YouTube",
+            "Automated production from episode two is ready but hasn’t been run yet; 23 automated tests pass",
+          ],
+          tools: "Python, ffmpeg, Google Flow, Fish Audio",
+        },
+        {
+          period: "January 2027 – present",
+          title: "Work outfit reels",
+          desc: "Illustrated outfit reels for working women in their 30s and 40s.",
+          items: [
+            "Split into five stages (research, planning, pictures, review, scheduling); code checks rules such as sizes and no prices on screen",
+            "Three trial reels made, nothing posted yet; 45 automated tests pass",
+          ],
+          tools: "Python, HyperFrames (a tool that turns HTML into video)",
+        },
       ],
     },
     education: [
@@ -190,7 +322,7 @@ export const pages = {
       ["January 2026", "AWS Certified Cloud Practitioner (CLF)", "Passed"],
       ["December 2026", "AWS Certified Solutions Architect – Associate (SAA)", "Passed"],
     ],
-    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find a personal project I’m building with Claude Code.", link: "View on Notion", github: "Design documents and test items on GitHub" },
+    notes: { text: "I’ve written about my projects and how I work on Notion.\nYou’ll also find the personal projects I’m building with Claude Code.", link: "View on Notion", github: "Design documents and test items on GitHub" },
     contact: "For work enquiries, please get in touch by email.",
   },
 
@@ -263,14 +395,80 @@ export const pages = {
       ["Windows", "10년", "설치와 설정 가능"],
     ],
     personal: {
-      period: "2027년 1월 – 현재",
-      title: "출근 코디 릴스 제작 자동화",
-      desc: "30~40대 일하는 여성을 위한 일러스트 코디 릴스를 만드는 개인 프로젝트입니다. Claude Code로 개발하고 있습니다.",
-      items: [
-          "조사·기획·그림·검수·예약을 5단계로 나눠 예약 작업으로 연결하는 구성",
-          "사이즈, 가격 표시 같은 규칙은 프로그램이 검사",
-          "Python, HyperFrames(HTML을 영상으로 만드는 도구)",
-          "현재: 시험 릴스 3편 제작, 게시 전",
+      intro: "Claude Code로 개발하고 운영하는 개인 프로젝트입니다. 공개한 것도 있고, 아직 시험 중인 것도 있습니다.",
+      toolLabel: "사용 도구: ",
+      list: [
+        {
+          period: "2026년 12월 – 현재",
+          title: "일곱난장이: 클레이 운동 릴스 자동 제작",
+          desc: "클레이 난쟁이가 자투리 시간에 할 수 있는 운동을 알려 주는 세로 영상입니다. 대본부터 인스타그램·유튜브 예약까지 자동화했습니다.",
+          items: [
+            "작업을 세션 5개로 나누고 상태 파일로 이어받는 구조. 중간에 멈춰도 그 단계부터 다시 시작",
+            "중복 예약을 막고, 검수를 통과하지 못한 영상은 올리지 않도록 설정",
+          ],
+          tools: "Claude Code, Google Flow, Node.js, PowerShell, Buffer",
+        },
+        {
+          period: "2026년 12월 – 현재",
+          title: "도쿄 워킹맘툰: 인스타툰 자동 제작",
+          desc: "도쿄에서 일하는 토끼 엄마의 하루를 그리는 인스타툰입니다. 대본, 이미지, 검수, 예약, 결과 기록을 5단계로 연결했습니다.",
+          items: [
+            "그림 속 글자, 캐릭터, 개인정보를 게시 전에 검수",
+            "두 번 불합격한 회차는 보류하고 알림",
+          ],
+          tools: "Claude Code, Google Flow, Canva, Buffer, Notion",
+        },
+        {
+          period: "2026년 12월 – 현재",
+          title: "오바케 그림책: 아이 그림이 움직이는 이야기 앱",
+          desc: "아이가 아이패드에 그린 오바케가 움직이고, 고른 답에 따라 이야기가 달라지는 그림책 앱입니다. 한국어와 일본어로 공개했습니다.",
+          items: [
+            "이야기 100편, 선택 2번, 결말 3개. 그림과 기록은 기기 안에만 저장",
+            "규칙과 화면 코드를 나누고 자동 테스트 281개 통과",
+          ],
+          tools: "HTML, CSS, JavaScript(프레임워크 없음), IndexedDB, GitHub Pages",
+        },
+        {
+          period: "2026년 12월 – 현재",
+          title: "ohmymoney: 일본어 경제 카드뉴스 자동 제작",
+          desc: "경제 뉴스가 실수령액에 어떤 영향을 주는지 알려 주는 일본어 인스타그램 카드뉴스입니다.",
+          items: [
+            "숫자는 관공서, 일본은행 같은 1차 자료로 확인하고 출처를 표시",
+            "만드는 쪽(Claude)과 검수하는 쪽(GPT)을 나누고, 검수 뒤에 내용이 바뀐 것은 예약하지 않는 구조",
+          ],
+          tools: "Claude Code, Codex CLI, Node.js, Buffer",
+        },
+        {
+          period: "2026년 12월 – 현재",
+          title: "AI 자동화 운영 개선",
+          desc: "여러 자동 제작 프로젝트가 AI 도구의 무료 한도를 나눠 쓸 수 있도록 운영 규칙을 정리했습니다.",
+          items: [
+            "도구 순위, 다음 도구로 넘어가는 조건, 멈추는 조건을 문서로 정리",
+            "생성 전에 남은 한도를 확인하고 생성 후에 사용량을 적는 공용 장부 제작",
+            "제작 시간을 저녁으로 모으고 게시 횟수를 무료 한도에 맞게 조정",
+          ],
+          tools: "Claude Code, Python",
+        },
+        {
+          period: "2027년 1월 – 현재",
+          title: "송이네 잠자리동화: 창작 동화 영상 제작",
+          desc: "잠들기 전에 보는 창작 동화 영상입니다. 그림, 낭독, 자막을 직접 만든 프로그램으로 가로·세로 영상으로 합칩니다.",
+          items: [
+            "첫 편을 유튜브에 공개",
+            "2편부터 쓸 자동 제작은 준비됐고 실행 전. 자동 테스트 23개 통과",
+          ],
+          tools: "Python, ffmpeg, Google Flow, Fish Audio",
+        },
+        {
+          period: "2027년 1월 – 현재",
+          title: "출근 코디 릴스: 코디 영상 제작",
+          desc: "30~40대 일하는 여성을 위한 일러스트 코디 릴스를 만드는 프로젝트입니다.",
+          items: [
+            "조사·기획·그림·검수·예약 5단계로 나누고, 사이즈와 가격 표시 같은 규칙은 프로그램이 검사",
+            "시험 릴스 3편 제작, 게시 전. 자동 테스트 45개 통과",
+          ],
+          tools: "Python, HyperFrames(HTML을 영상으로 만드는 도구)",
+        },
       ],
     },
     education: [
