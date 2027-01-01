@@ -88,6 +88,16 @@ export const pages = {
       list: [
         {
           period: "2026年12月 – 現在",
+          title: "おばけえほん：子どもの絵が動くお話アプリ",
+          desc: "子どもがiPadで描いたおばけが動き、選んだ答えでお話が変わる絵本アプリです。韓国語と日本語で公開しています。",
+          items: [
+            "お話100編、選択2回、結末3種類。絵と記録は端末の中だけに保存",
+            "ルールと画面のコードを分け、自動テスト281件に合格",
+          ],
+          tools: "HTML、CSS、JavaScript（フレームワークなし）、IndexedDB、GitHub Pages",
+        },
+        {
+          period: "2026年12月 – 現在",
           title: "七人の小人：クレイ運動リールの自動制作",
           desc: "すきま時間にできる運動を、クレイの小人が紹介する縦型動画です。台本からInstagram・YouTubeの予約までを自動化しました。",
           items: [
@@ -105,16 +115,6 @@ export const pages = {
             "2回不合格になった回は保留にして通知",
           ],
           tools: "Claude Code、Google Flow、Canva、Buffer、Notion",
-        },
-        {
-          period: "2026年12月 – 現在",
-          title: "おばけえほん：子どもの絵が動くお話アプリ",
-          desc: "子どもがiPadで描いたおばけが動き、選んだ答えでお話が変わる絵本アプリです。韓国語と日本語で公開しています。",
-          items: [
-            "お話100編、選択2回、結末3種類。絵と記録は端末の中だけに保存",
-            "ルールと画面のコードを分け、自動テスト281件に合格",
-          ],
-          tools: "HTML、CSS、JavaScript（フレームワークなし）、IndexedDB、GitHub Pages",
         },
         {
           period: "2026年12月 – 現在",
@@ -244,6 +244,16 @@ export const pages = {
       list: [
         {
           period: "December 2026 – present",
+          title: "Obake Picture Book: a story app where a child’s drawings move",
+          desc: "A picture book app where a little ghost (obake) drawn on an iPad comes to life, and the story changes with the answers a child picks. It’s public, in Korean and Japanese.",
+          items: [
+            "100 stories with two choices and three endings each; all data stays on the device",
+            "Rules are kept apart from screen code and pass 281 automated tests",
+          ],
+          tools: "HTML, CSS, JavaScript (no framework), IndexedDB, GitHub Pages",
+        },
+        {
+          period: "December 2026 – present",
           title: "Seven Dwarfs: automated clay workout reels",
           desc: "Short vertical videos in which clay dwarfs show exercises for spare moments. Everything from the script to scheduling on Instagram and YouTube is automated.",
           items: [
@@ -261,16 +271,6 @@ export const pages = {
             "An episode that fails review twice is put on hold and I’m notified",
           ],
           tools: "Claude Code, Google Flow, Canva, Buffer, Notion",
-        },
-        {
-          period: "December 2026 – present",
-          title: "Obake Picture Book: a story app where a child’s drawings move",
-          desc: "A picture book app where a little ghost (obake) drawn on an iPad comes to life, and the story changes with the answers a child picks. It’s public, in Korean and Japanese.",
-          items: [
-            "100 stories with two choices and three endings each; all data stays on the device",
-            "Rules are kept apart from screen code and pass 281 automated tests",
-          ],
-          tools: "HTML, CSS, JavaScript (no framework), IndexedDB, GitHub Pages",
         },
         {
           period: "December 2026 – present",
@@ -400,6 +400,16 @@ export const pages = {
       list: [
         {
           period: "2026년 12월 – 현재",
+          title: "오바케 그림책: 아이 그림이 움직이는 이야기 앱",
+          desc: "아이가 아이패드에 그린 오바케가 움직이고, 고른 답에 따라 이야기가 달라지는 그림책 앱입니다. 한국어와 일본어로 공개했습니다.",
+          items: [
+            "이야기 100편, 선택 2번, 결말 3개. 그림과 기록은 기기 안에만 저장",
+            "규칙과 화면 코드를 나누고 자동 테스트 281개 통과",
+          ],
+          tools: "HTML, CSS, JavaScript(프레임워크 없음), IndexedDB, GitHub Pages",
+        },
+        {
+          period: "2026년 12월 – 현재",
           title: "일곱난장이: 클레이 운동 릴스 자동 제작",
           desc: "클레이 난쟁이가 자투리 시간에 할 수 있는 운동을 알려 주는 세로 영상입니다. 대본부터 인스타그램·유튜브 예약까지 자동화했습니다.",
           items: [
@@ -417,16 +427,6 @@ export const pages = {
             "두 번 불합격한 회차는 보류하고 알림",
           ],
           tools: "Claude Code, Google Flow, Canva, Buffer, Notion",
-        },
-        {
-          period: "2026년 12월 – 현재",
-          title: "오바케 그림책: 아이 그림이 움직이는 이야기 앱",
-          desc: "아이가 아이패드에 그린 오바케가 움직이고, 고른 답에 따라 이야기가 달라지는 그림책 앱입니다. 한국어와 일본어로 공개했습니다.",
-          items: [
-            "이야기 100편, 선택 2번, 결말 3개. 그림과 기록은 기기 안에만 저장",
-            "규칙과 화면 코드를 나누고 자동 테스트 281개 통과",
-          ],
-          tools: "HTML, CSS, JavaScript(프레임워크 없음), IndexedDB, GitHub Pages",
         },
         {
           period: "2026년 12월 – 현재",
